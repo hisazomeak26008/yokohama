@@ -92,7 +92,7 @@ const SONG_LIST = {
         lyric: `
             <span>わが<ruby>日<rt>ひ</rt></ruby>の<ruby>本<rt>もと</rt></ruby>は<ruby>島國<rt>しまぐに</rt></ruby>よ</span>
             <span><ruby>朝日<rt>あさひ</rt>輝<rt>かゞよ</rt></ruby>ふ<ruby>海<rt>うみ</rt></ruby>に</span>
-            <span><ruby>聯<rt>つらな</rt></ruby>り<ruby>峙<rt>そばだ</rt></ruby>つ<ruby>島々<rt>しま<span class="odori">〲</span></rt></ruby>なれば</span>
+            <span><ruby>聯<rt>つらな</rt></ruby>り<ruby>峙<rt>そばだ</rt></ruby>つ<ruby>島々<rt>しま<span class="odori">〴〵</span></rt></ruby>なれば</span>
             <span>あらゆる<ruby>國<rt>くに</rt></ruby>より<ruby>舟<rt>ふね</rt></ruby>こそ<ruby>通<rt>かよ</rt></ruby>へ</span>
 
             <span>されば<ruby>港<rt>みなと</rt></ruby>の<ruby>數<rt>かず</rt>多<rt>おゝ</rt></ruby>かれど</span>
